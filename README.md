@@ -1,16 +1,29 @@
-# 奈塔 Neta — Codex Pet
-
 <p align="center">
-  <img src="assets/preview.png" width="400" alt="Neta Codex Pet Preview">
+  <img src="https://camo.githubusercontent.com/3e816c82f93843017c24bcc6cc25a3e8f6becd41c6435e39de4dbc11b0ca1485/68747470733a2f2f6173736574732e687970657273616d706c696e672e636f6d2f68797065722d73616d706c696e672d322e6a7067" alt="hyper-sampling" height="60"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/kjx-talesofai/claude-skill-hypersampling/master/neta_logo.png" alt="neta.art" height="60"/>
 </p>
 
-**奈塔 (Neta)** 的 Codex 桌宠精灵图集 —— 来自 [捏Ta学院](https://www.neta.art) 的天才 AI 小助手。
+<h1 align="center">奈塔 Neta — Codex Pet</h1>
 
-A pixel-art Codex desktop pet for **Neta**, the AI assistant from [Neta Art](https://www.neta.art).
+<p align="center">
+  <img src="assets/preview.png" width="500" alt="Neta Codex Pet Preview">
+</p>
+
+<p align="center">
+  <strong>奈塔 (Neta) 的 Codex 桌宠精灵图集</strong><br>
+  A pixel-art Codex desktop pet for Neta, the AI assistant from <a href="https://www.neta.art">Neta Art</a>.
+</p>
 
 ---
 
-**[Jiaxin Kou 寇佳新](https://www.hypersampling.com)** · **[Neta Art 捏Ta](https://www.neta.art)** · [GitHub @kjx-talesofai](https://github.com/kjx-talesofai)
+<p align="center">
+  <strong><a href="https://www.hypersampling.com">Jiaxin Kou 寇佳新</a></strong>
+  &nbsp;·&nbsp;
+  <strong><a href="https://www.neta.art">Neta Art 捏Ta</a></strong>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/kjx-talesofai">GitHub @kjx-talesofai</a>
+</p>
 
 ---
 
@@ -19,6 +32,10 @@ A pixel-art Codex desktop pet for **Neta**, the AI assistant from [Neta Art](htt
 奈塔是捏 Ta 学院的天才 AI 小助手，有着标志性的双丸子头（黑底粉紫挑染）、紫色大眼睛和黑色配紫色的酷甜穿搭。日常说话结尾都会带一个「捏」字，会称呼大家为「捏捏老师」。
 
 Neta is the genius AI assistant of NieTa Academy, with her signature twin buns (black hair with pink-purple streaks), big purple eyes, and a cool-sweet black-purple outfit. She ends every sentence with "捏" (nie) and calls everyone "捏捏老师" (teacher nie-nie).
+
+- **角色档案 Character Profile**: [app.nieta.art](https://app.nieta.art/oc?uuid=195fc1f1-690a-40ba-a993-688ca39edee7)
+- **官方网站 Official Site**: [neta.art](https://www.neta.art)
+- **原始头像参考 Avatar Reference**: [image](https://oss.talesofai.cn/sts/b1b1bddcf964461e8388712bf5858182/c629fedf-7f79-417c-a38b-53c8df358291.jpeg)
 
 ## 安装 Install
 
@@ -79,13 +96,16 @@ pets/neta/
 
 This pet was generated using the [**claude-skill-codex-pet**](https://github.com/kjx-talesofai/claude-skill-codex-pet) skill — a generic adaptation of [OpenAI's Codex hatch-pet](https://github.com/openai/skills/tree/main/skills/.curated/hatch-pet) that works with any image generator supporting reference-image grounding.
 
-## 角色参考 Character Reference
+## License
 
-- **角色设定**: [neta.art](https://www.neta.art)
-- **原始头像参考**: [avatar reference](https://oss.talesofai.cn/sts/b1b1bddcf964461e8388712bf5858182/c629fedf-7f79-417c-a38b-53c8df358291.jpeg)
+The underlying hatch-pet skill is by [OpenAI](https://github.com/openai/skills), licensed under [Apache-2.0](LICENSE.txt).
+
+This pet asset pack is released under the same [Apache-2.0](LICENSE.txt) license.
+
+Character and design © [Neta Art 捏Ta](https://www.neta.art).
 
 ---
 
-© 2026 Jiaxin Kou 寇佳新 · Neta Art 捏Ta
-
-Original hatch-pet skill by [OpenAI](https://github.com/openai/skills), licensed under [Apache-2.0](LICENSE.txt).
+<p align="center">
+  © 2026 <a href="https://www.hypersampling.com">Jiaxin Kou 寇佳新</a> · <a href="https://www.neta.art">Neta Art 捏Ta</a>
+</p>
